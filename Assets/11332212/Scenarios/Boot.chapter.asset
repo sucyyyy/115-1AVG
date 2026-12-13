@@ -57,6 +57,14 @@ MonoBehaviour:
       - .4
       - 
       - lumihappy.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u5695\u7C73"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -73,6 +81,14 @@ MonoBehaviour:
       - .4
       - 
       - lumisad.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u5695\u7C73"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -89,6 +105,14 @@ MonoBehaviour:
       - .4
       - 
       - badhappy.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u5E8A"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -105,12 +129,28 @@ MonoBehaviour:
       - .4
       - 
       - badsad.png
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206\u5E8A"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u65C1\u767D"
+      - "\u65C1\u767D"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/11332212/Scenarios/11332212.xls:Character
     type: 1
-    textLength: 248
+    textLength: 286
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 5d6a169be37dbd74399e7012bf2eab76, type: 3}
   - rows:
@@ -166,9 +206,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u72D7\u73A9\u5177"
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - "Event/\u72D7\u73A9\u5177"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/11332212/Scenarios/11332212.xls:Texture
     type: 1
-    textLength: 135
+    textLength: 155
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 5d6a169be37dbd74399e7012bf2eab76, type: 3}
   - rows:
@@ -411,9 +466,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u623F\u9593\u97F3\u6A02"
+      - "\u623F\u9593\u97F3\u6A02"
+      - Bgm
+      - "\u65E9\u4E0A\u97F3\u6A02.mp3"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/11332212/Scenarios/11332212.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 56
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 5d6a169be37dbd74399e7012bf2eab76, type: 3}
   - rows:

@@ -8552,6 +8552,7 @@ GameObject:
   - component: {fileID: 456724014}
   - component: {fileID: 456724018}
   - component: {fileID: 456724019}
+  - component: {fileID: 456724020}
   m_Layer: 0
   m_Name: AdvEngine
   m_TagString: Untagged
@@ -9024,6 +9025,26 @@ MonoBehaviour:
   engine: {fileID: 456724002}
   targets:
   - {fileID: 1083959040}
+--- !u!114 &456724020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 456724000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 075ecbc762c50c14ca4d57bf3ad22f54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Utage::Utage.AdvCharacterGrayOutController
+  engine: {fileID: 456724002}
+  mask: 1
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  subColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  fadeTime: 0.2
+  noGrayoutCharacters: []
+  enableChangeOrder: 0
+  orderOffset: 100
 --- !u!1 &462686638
 GameObject:
   m_ObjectHideFlags: 0
@@ -31101,7 +31122,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   prevView: {fileID: 0}
-  bgm: {fileID: 0}
+  bgm: {fileID: 8300000, guid: 5479b5e9822968c4bb2db167e45da8ef, type: 3}
   introTime: 0
   fadeInTime: 0
   isStopBgmIfNoneBgm: 0
