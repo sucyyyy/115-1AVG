@@ -44,9 +44,73 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u5695\u7C73\u958B\u5FC3"
+      - "\u5695\u7C73"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - .4
+      - 
+      - lumihappy.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5695\u7C73\u751F\u6C23"
+      - "\u5695\u7C73"
+      - "\u751F\u6C23"
+      - 
+      - 
+      - 
+      - 
+      - .4
+      - 
+      - lumisad.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u5E8A\u958B\u5FC3"
+      - "\u5E8A"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - .4
+      - 
+      - badhappy.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u5E8A\u751F\u6C23"
+      - "\u5E8A"
+      - "\u751F\u6C23"
+      - 
+      - 
+      - 
+      - 
+      - .4
+      - 
+      - badsad.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/11332212/Scenarios/11332212.xls:Character
     type: 1
-    textLength: 166
+    textLength: 248
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 5d6a169be37dbd74399e7012bf2eab76, type: 3}
   - rows:
@@ -72,9 +136,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u623F\u9593"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 2
+      - 
+      - room.jpg
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u516C\u5712"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 2
+      - 
+      - o.jpg
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/11332212/Scenarios/11332212.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 135
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 5d6a169be37dbd74399e7012bf2eab76, type: 3}
   - rows:
@@ -115,9 +209,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - -80
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5DE6\u908A"
+      - Character
+      - -300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3\u908A"
+      - Character
+      - 300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/11332212/Scenarios/11332212.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 168
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 5d6a169be37dbd74399e7012bf2eab76, type: 3}
   - rows:
